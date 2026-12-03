@@ -1,0 +1,13 @@
+characteristic,Detected,Missed
+"OMI ECGs, n",173,12
+"STEMI-OMI, n (%)",122 (71),3 (25)
+"NSTEMI-OMI, n (%)",51 (29),9 (75)
+"Age, years, mean (SD)",64.9 (12.9),65.5 (11.4)
+"Female, n (%)",42 (24),4 (33)
+"ECG to angiography, h, median (IQR)",8.5 (4.0 to 31.3),17.5 (9.0 to 34.9)
+"Culprit LAD, n (%)",56 (32),4 (33)
+"Culprit LCX, n (%)",32 (18),5 (42)
+"Culprit RCA, n (%)",53 (31),1 (8)
+"Culprit Left main, n (%)",2 (1),0 (0)
+"Culprit Multiple territories, n (%)",18 (10),1 (8)
+"Culprit None recorded, n (%)",12 (7),1 (8)

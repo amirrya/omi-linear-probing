@@ -1,0 +1,8 @@
+{
+  "n_test_OMI": 185,
+  "n_STEMI_OMI": 125,
+  "n_NSTEMI_OMI": 60,
+  "STEMI_dx_sens_for_OMI": 0.6756756756756757,
+  "STEMI_dx_spec_for_OMI": 0.9551765172550575,
+  "STEMI_dx_spec_val": 0.9593046226787831
+}

@@ -1,0 +1,15 @@
+characteristic,Training,Validation,Internal test,Official hidden test
+"ECGs, n","12,556","2,696","2,706","1,995"
+"Patients, n","11,911","2,552","2,553","1,891"
+"ECGs per patient, median (max)",1 (4),1 (4),1 (5),1 (3)
+"Age, years, mean (SD)",64.8 (11.1),65.0 (10.7),64.9 (11.0),65.1 (11.1)
+"Female, n (%)","4,726 (39.7)","1,068 (41.8)","1,062 (41.6)",762 (40.3)
+"OMI, n (%)",801 (6.4),165 (6.1),185 (6.8),withheld
+"STEMI, n (%)",997 (7.9),207 (7.7),238 (8.8),withheld
+"NSTEMI, n (%)",882 (7.0),176 (6.5),177 (6.5),withheld
+"Unstable angina, n (%)","4,345 (34.6)",908 (33.7),960 (35.5),withheld
+"Prior PCI, n (%)",900 (7.2),212 (7.9),211 (7.8),withheld
+"Paced rhythm, n (%)",238 (1.9),58 (2.2),42 (1.6),withheld
+"VF/VT, n (%)",582 (4.6),141 (5.2),146 (5.4),withheld
+"Chronic total occlusion, n (%)",663 (5.3),140 (5.2),154 (5.7),withheld
+"ECG to angiography, h, median (IQR)",26.6 (7.4 to 65.4),27.5 (7.1 to 67.8),26.9 (7.3 to 64.1),27.9 (8.2 to 66.5)

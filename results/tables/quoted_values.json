@@ -1,0 +1,188 @@
+{
+  "labeled_ecgs_after_exclusion": 17958,
+  "labeled_patients_after_exclusion": 17016,
+  "test_non_OMI_ecgs": 2521,
+  "release_ecgs": 19955,
+  "release_patients": 18909,
+  "end_to_end": {
+    "runs": 61,
+    "final_models": 50,
+    "configuration_candidates": 11,
+    "runs_with_nonfinite_values": [
+      {
+        "run": "grid_scratch_lr0.003_bn0",
+        "nonfinite_loss_batches": 258,
+        "first_nonfinite_epoch": 2.0,
+        "best_epoch": 1
+      }
+    ],
+    "total_hours": 3.8712365484899944,
+    "scratch": {
+      "total_minutes": 150.81318141619363,
+      "final_models": 25,
+      "best_epoch_median": 9.0,
+      "best_epoch_min": 2,
+      "best_epoch_max": 15
+    },
+    "lpft": {
+      "total_minutes": 81.46101149320602,
+      "final_models": 25,
+      "best_epoch_median": 4.0,
+      "best_epoch_min": 1,
+      "best_epoch_max": 11
+    }
+  },
+  "NSTEMI_OMI_identified_by_probe_or_STEMI_diagnosis": {
+    "0.01": "6 of 60",
+    "0.02": "6 of 60",
+    "0.05": "9 of 60",
+    "0.1": "7 of 60",
+    "0.25": "13 of 60",
+    "0.5": "11 of 60",
+    "1": "14 of 60"
+  },
+  "single_territory_LAD_LCX_RCA": 151,
+  "sensitivity_analyses_max_abs_auroc_change": {
+    "0.05": 0.01115962030705675,
+    "1": 0.015450044505522897
+  },
+  "net_benefit": {
+    "0.05": {
+      "above_stemi_diagnosis_at_pt": [
+        0.01,
+        0.02,
+        0.03,
+        0.04
+      ],
+      "above_treat_all_and_none_at_every_pt": true,
+      "at_pt_0.04": {
+        "probe": 0.04827235772357724,
+        "stemi_diagnosis": 0.04445368317319537
+      }
+    },
+    "1": {
+      "above_stemi_diagnosis_at_pt": [
+        0.01,
+        0.02,
+        0.03,
+        0.04,
+        0.05
+      ],
+      "above_treat_all_and_none_at_every_pt": true,
+      "at_pt_0.04": {
+        "probe": 0.04973515644247351,
+        "stemi_diagnosis": 0.04445368317319537
+      }
+    }
+  },
+  "ptbxl": {
+    "ecgs": 21799,
+    "patients": 18869,
+    "train_ecgs": 17418,
+    "train_positive": 4379,
+    "train_negative": 13039,
+    "val_ecgs": 2183,
+    "val_positive": 540,
+    "val_negative": 1643,
+    "test_ecgs": 2198,
+    "test_positive": 550,
+    "test_negative": 1648,
+    "full_auprc_mean": 0.8421017520615355,
+    "matched_size_train_positive_negative_total": [
+      [
+        801,
+        2385,
+        3186
+      ]
+    ]
+  },
+  "published_values_implied_composition": {
+    "searched_omi": [
+      1,
+      400
+    ],
+    "searched_non_omi": [
+      500,
+      3000
+    ],
+    "consistent": [
+      {
+        "omi": 119,
+        "non_omi": 1705,
+        "TP_FP": {
+          "Expert 1": [
+            [
+              33,
+              48
+            ]
+          ],
+          "Expert 2": [
+            [
+              51,
+              100
+            ]
+          ],
+          "Dataset baseline CNN": [
+            [
+              83,
+              217
+            ]
+          ]
+        }
+      },
+      {
+        "omi": 119,
+        "non_omi": 1706,
+        "TP_FP": {
+          "Expert 1": [
+            [
+              33,
+              48
+            ]
+          ],
+          "Expert 2": [
+            [
+              51,
+              100
+            ]
+          ],
+          "Dataset baseline CNN": [
+            [
+              83,
+              217
+            ]
+          ]
+        }
+      },
+      {
+        "omi": 119,
+        "non_omi": 1707,
+        "TP_FP": {
+          "Expert 1": [
+            [
+              33,
+              48
+            ]
+          ],
+          "Expert 2": [
+            [
+              51,
+              100
+            ]
+          ],
+          "Dataset baseline CNN": [
+            [
+              83,
+              217
+            ]
+          ]
+        }
+      }
+    ],
+    "consistent_with_present_official_test_set": {
+      "Expert 1": [],
+      "Expert 2": [],
+      "Dataset baseline CNN": []
+    }
+  }
+}
